@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn
+nltk
+spacy
+pytesseract
+opencv-python
+langdetect
+matplotlib
+seaborn
+speechrecognition
